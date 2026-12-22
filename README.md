@@ -16,6 +16,6 @@
 
 <div align="center">
   <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fazabsharcontact&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fazabsharcontact&layout=compact&theme=tokyonight&hide_border=true&hide=html,css" alt="Top Languages" />
 </div>
 </div>
