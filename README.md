@@ -6,18 +6,16 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,express,tailwind,laravel,php,python,mysql,git,react&theme=light&perline=6" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,golang,cs,php,python,nodejs,express,react,tailwind,laravel,mysql,postgresql,git,docker&theme=light&perline=6" />
   </a>
 </div>
 
 <br>
 
-<!-- GitHub Stats -- >
+<h3 align="center">Top Languages.</h3>
 
-<a href="https://github.com/fazabsharcontact">
-  <img align="center" style="margin:0.5rem" src="https://github-readme-stats..." />
-</a>
-
-<a href="https://github.com/fazabsharcontact">
-  <img align="center" style="margin:0.5rem" src="https://github-readme-stats..." alt="faza's GitHub Stats" />
-</a>
+<div align="center">
+  <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fazabsharcontact&layout=compact" alt="Top Languages" />
+</div>
+</div>
